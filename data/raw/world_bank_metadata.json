@@ -1,7 +1,7 @@
 {
   "source": "World Bank World Development Indicators",
   "api": "https://api.worldbank.org/v2",
-  "retrieved_at_utc": "2026-12-02T02:19:34.628532+00:00",
+  "retrieved_at_utc": "2026-12-03T07:15:49.448494+00:00",
   "requested_years": [
     2000,
     2026
